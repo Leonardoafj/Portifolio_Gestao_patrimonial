@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,551;1,551&display=swap');
+
+
+
+.inter-titulo-site {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 752;
+  font-style: italic;
+}
+
+
+.roboto-texto-intro {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.roboto-titulo-tabela {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 551;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.inter-item-tabela {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+
+.montserrat-titulo-funcao {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 551;
+  font-style: italic;
+}

@@ -1,0 +1,32 @@
+$primary: #4a90e2;
+$background: #f9f9f9;
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: $background;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+}
+
+header {
+  background-color: $primary;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+
+  a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+main {
+  padding: 2rem;
+}
